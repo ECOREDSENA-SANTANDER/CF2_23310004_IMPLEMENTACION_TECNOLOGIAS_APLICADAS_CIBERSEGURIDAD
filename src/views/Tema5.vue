@@ -182,7 +182,7 @@
                           td Cambio de configuración, aislamiento.
                         tr
                           td Recuperación
-                          td Restablcer servicios.
+                          td Restablecer servicios.
                           td Copias, redundancia, plan de recuperación.
                   
     .row.justify-content-center.align-items-center.mb-0
@@ -205,7 +205,7 @@
               img(src='@/assets/curso/tema5/13.png')
           .row.justify-content-center.align-items-center(titulo="Ejecución de mecanismos de acceso seguro")
             .col-lg-6.mb-lg-0.mb-4
-              p.mb-0 Comprende la implementación de controles como #[b MFA #[em (Multi-Factor Authentication),] VPN #[em (Virtual Private Network),]]certificados digitales y administración basada en roles. Se validan accesos permitidos y restringidos, recuperación de cuentas, bloqueo y revocación de permisos.
+              p.mb-0 Comprende la implementación de controles como #[b MFA #[em (Multi-Factor Authentication),] VPN #[em (Virtual Private Network),]]     certificados digitales y administración basada en roles. Se validan accesos permitidos y restringidos, recuperación de cuentas, bloqueo y revocación de permisos.
             .col-lg-5.col-md-8.col-10
               img(src='@/assets/curso/tema5/14.png')
           .row.justify-content-center.align-items-center(titulo="Comprobación del funcionamiento")
